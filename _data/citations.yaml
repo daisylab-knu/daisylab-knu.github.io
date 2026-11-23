@@ -1,5 +1,19 @@
 # DO NOT EDIT, GENERATED AUTOMATICALLY
 
+- id: doi:10.1145/3799682.3841082
+  title: 'DAMEC: Disease-Aware Multi-Expert Consensus Framework for Study-Level Radiology
+    Report Generation'
+  authors:
+  - Junyeong Maeng
+  - Eunsong Kang
+  - Heung-Il Suk
+  publisher: Proceedings of the 35th ACM International Conference on Information and
+    Knowledge Management
+  date: '2026-11-06'
+  link: https://doi.org/hctp86
+  orcid: 0009-0007-3010-5144
+  plugin: orcid.py
+  file: orcid.yaml
 - id: doi:10.1007/978-3-032-04981-0_15
   title: "Diff-RRG: Longitudinal Disease-Wise Patch Difference as\_Guidance for\_\
     LLM-Based Radiology Report Generation"
@@ -167,7 +181,7 @@
   - Eun Kyong Shin
   publisher: Scientific Reports
   date: '2024-09-09'
-  link: https://doi.org/10.1038/s41598-024-71309-2
+  link: https://doi.org/hctp87
   image: /images/Neurodevelopmental imprints of sociomarkers in adolescent brain connectomes.webp
   plugin: sources.py
   file: sources.yaml
@@ -201,7 +215,7 @@
   - Young-Chul Chung
   publisher: Psychiatry Research
   date: '2022-11-01'
-  link: https://doi.org/10.1016/j.psychres.2022.114871
+  link: https://doi.org/hctp88
   image: /images/Altered functional connectivity in psychotic disorder not otherwise
     specified.jpg
   plugin: sources.py
@@ -216,7 +230,7 @@
   - Heung-Il Suk
   publisher: NeuroImage
   date: '2021-08-01'
-  link: https://doi.org/10.1016/j.neuroimage.2021.118048
+  link: https://doi.org/gndrjm
   image: /images/A unified framework for personalized regions selection and functional
     relation modeling for early MCI identification.jpg
   plugin: sources.py
@@ -262,7 +276,7 @@
   publisher: International Conference on Medical Image Computing and Computer-Assisted
     Intervention (MICCAI 2021)
   date: '2021-01-01'
-  link: https://doi.org/10.1007/978-3-030-87240-3_48
+  link: https://doi.org/hctp89
   image: /images/Meta-modulation Network for Domain Generalization in Multi-site fMRI
     Classification git.png
   plugin: sources.py
