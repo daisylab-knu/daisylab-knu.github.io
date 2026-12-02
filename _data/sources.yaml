@@ -1,4 +1,13 @@
 # Existing citations overrides (for mapping local images or overriding fields)
+- title: "STRIVE: Multi-Agent Structured Temporal Reasoning with Integrated Verification for Longitudinal Radiology Report Generation"
+  authors:
+  - Junyeong Maeng
+  - Eunsong Kang†
+  - Heung-Il Suk†
+  image: /images/STRIVE.jpg
+  publisher: 41st AAAI Conference on Artificial Intelligence (AAAI 2027)
+  date: '2027-02-16'
+
 - title: "DAMEC: Disease-Aware Multi-Expert Consensus Framework for Study-Level Radiology Report Generation"
   authors:
   - Junyeong Maeng
