@@ -144,6 +144,17 @@
   file: sources.yaml
   image: /images/BrainWaveNet Wavelet-Based Transformer for Autism Spectrum Disorder
     Diagnosis.jpg
+- title: 'STRIVE: Multi-Agent Structured Temporal Reasoning with Integrated Verification
+    for Longitudinal Radiology Report Generation'
+  authors:
+  - Junyeong Maeng
+  - "Eunsong Kang\u2020"
+  - "Heung-Il Suk\u2020"
+  image: /images/STRIVE.jpg
+  publisher: 41st AAAI Conference on Artificial Intelligence (AAAI 2027)
+  date: '2027-02-16'
+  plugin: sources.py
+  file: sources.yaml
 - title: 'DAMEC: Disease-Aware Multi-Expert Consensus Framework for Study-Level Radiology
     Report Generation'
   authors:
